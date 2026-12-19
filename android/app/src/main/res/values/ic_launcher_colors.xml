@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand orange: same as AppColors.orange in lib/core/theme/app_colors.dart -->
+    <color name="ic_launcher_background">#F77F00</color>
+</resources>
